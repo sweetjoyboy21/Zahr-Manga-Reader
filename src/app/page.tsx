@@ -368,7 +368,7 @@ export default function Home() {
       <footer id="footer">
         <div className="footer-brand"><span className="brand-mark">Z</span> ZAHR<span className="brand-accent">MANGA</span></div>
         <p>Tempat menemukan cerita dan petualangan manga favoritmu.</p>
-        <span className="footer-copy">© {new Date().getFullYear()} Zahr Manga Reader. Powered by Zahr Comic API.</span>
+        <span className="footer-copy">© {2026} Zahr Manga Reader. Powered by Zahr Comic API.</span>
       </footer>
     </main>
   );
